@@ -3,8 +3,8 @@ FROM public.ecr.aws/lambda/python:3.12
 COPY main.py  .
 COPY requirements.txt .
 
-ENV GEMINI_API_KEY=AIzaSyAADVQgIjmZ1gWj_rrIOE8ED3y0W3IiUfs
-ENV API_KEY=doeLcSCa1vQ5mojv0ULcOvsh7hgB-xYefNCTmvYbDDmAdPaiLWq
+ENV GEMINI_API_KEY=your_gemini_api_key
+ENV API_KEY=your_api_key
 
 RUN pip install -r requirements.txt
 
